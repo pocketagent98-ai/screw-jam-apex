@@ -1,0 +1,35 @@
+{
+  "currency": {
+    "soft": "coins",
+    "starting_coins": 250,
+    "toolbox_seal_reward": 15,
+    "level_base_reward": 50,
+    "level_step_reward": 5,
+    "daily_rewards": [100, 150, 200, 250, 350, 450, 750]
+  },
+  "workshop_themes": [
+    {"id": "carbon_forge", "name": "Carbon Forge", "cost": 0, "bg_top": "#101624", "bg_bot": "#1B263B", "board": "#1E293B"},
+    {"id": "oak_workshop", "name": "Oak Workshop", "cost": 200, "bg_top": "#2D1B12", "bg_bot": "#4A2E1F", "board": "#5C3A28"},
+    {"id": "neon_foundry", "name": "Neon Foundry", "cost": 350, "bg_top": "#0D0724", "bg_bot": "#1D1047", "board": "#19123B"},
+    {"id": "royal_blueprint", "name": "Royal Blueprint", "cost": 500, "bg_top": "#0B2447", "bg_bot": "#19376D", "board": "#142D55"}
+  ],
+  "ad_placements": {
+    "banner": {
+      "enabled": true,
+      "position": "bottom",
+      "provider_placeholder": "UnityAds_Banner_Android"
+    },
+    "interstitial": {
+      "enabled": true,
+      "frequency_levels": 2,
+      "min_cooldown_sec": 60,
+      "provider_placeholder": "UnityAds_Interstitial_Android"
+    },
+    "rewarded": [
+      {"placement": "unlock_extra_toolbox", "reward": "Unlock 3rd/4th active toolbox for level"},
+      {"placement": "revive_extra_hole", "reward": "+1 Buffer Hole and continue level"},
+      {"placement": "double_level_coins", "reward": "2x Level Victory Coins"},
+      {"placement": "free_booster_pack", "reward": "+1 selected booster"}
+    ]
+  }
+}
